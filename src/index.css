@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-orange: #F97316;
+  --color-brand-navy: #0F2238;
+  --color-bg-light: #F9FAFB;
+  --color-bg-dark: #111827;
+  --color-bg-surface: #1F2937;
+  
+  --color-status-pending-bg: #FEF9C3;
+  --color-status-pending-text: #854D0E;
+  
+  --color-status-assigned-bg: #DBEAFE;
+  --color-status-assigned-text: #1D4ED8;
+  
+  --color-status-transit-bg: #D1FAE5;
+  --color-status-transit-text: #065F46;
+  
+  --color-status-delivered-bg: #DCFCE7;
+  --color-status-delivered-text: #166534;
+  
+  --color-status-failed-bg: #FEE2E2;
+  --color-status-failed-text: #991B1B;
+  
+  --color-status-unassigned-bg: #F3F4F6;
+  --color-status-unassigned-text: #374151;
+
+  --font-sans: 'Inter', 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', ui-monospace, monospace;
+}
+
+@layer base {
+  :root {
+    --background: var(--color-bg-light);
+    --foreground: #111827;
+  }
+
+  /* Glassmorphism utility classes */
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/40 shadow-sm;
+  }
+  
+  .glass-dark {
+    @apply bg-gray-900/70 backdrop-blur-md border border-white/10 shadow-sm text-white;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    @apply antialiased font-sans text-sm;
+  }
+
+  input[type="range"] {
+    accent-color: var(--color-brand-orange);
+  }
+}
