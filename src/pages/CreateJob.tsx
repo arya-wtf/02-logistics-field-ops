@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useStore } from '../store/useStore';
 import { GlassCard } from '../components/ui';
-import { MapPin, User, Navigation, UploadCloud, Truck } from 'lucide-react';
+import { MapPin, User, Navigation, Truck } from 'lucide-react';
 
 export const CreateJob = () => {
     const { drivers, addJob } = useStore();

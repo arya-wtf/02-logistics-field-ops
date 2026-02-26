@@ -3,7 +3,7 @@ import { MapContainer, TileLayer, Marker, Popup, useMap } from 'react-leaflet';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import { useStore } from '../store/useStore';
-import { Map as MapIcon, Package, Truck } from 'lucide-react';
+import { Map as MapIcon, Truck } from 'lucide-react';
 
 const createDriverIcon = (status: string) => {
     let bgColor = 'bg-gray-400';

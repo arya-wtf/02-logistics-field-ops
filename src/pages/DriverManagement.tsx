@@ -1,6 +1,6 @@
 import { useStore } from '../store/useStore';
 import { GlassCard, StatusBadge } from '../components/ui';
-import { Truck, Star, MapPin, CheckCircle2, UserPlus, Clock } from 'lucide-react';
+import { Truck, Star, CheckCircle2, UserPlus, Clock } from 'lucide-react';
 
 export const DriverManagement = () => {
     const { drivers } = useStore();
